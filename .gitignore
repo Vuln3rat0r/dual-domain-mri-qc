@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.nii
+*.nii.gz
+*.h5
+*.dcm
+/data/
+.DS_Store
+*.log
